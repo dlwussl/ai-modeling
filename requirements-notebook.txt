@@ -1,0 +1,10 @@
+# test_pytorch.ipynb 전용 추가 의존성입니다.
+#   설치: .venv/bin/pip install -r requirements.txt -r requirements-notebook.txt
+#
+# 주의: 아래 버전은 현재 .venv 가 `--clear` 로 재생성되기 전 환경의 핀을 그대로
+# 옮겨온 것이며, 현재 venv 에는 설치돼 있지 않아 검증되지 않았습니다.
+# 설치 후 동작이 다르면 실제 버전에 맞춰 갱신하세요.
+
+torch==2.14.0
+torchvision==0.29.0
+jupyter==1.1.1
